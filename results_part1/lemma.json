@@ -1,0 +1,290 @@
+{
+ "continuous": [
+  {
+   "r": 0.5,
+   "busemann_progress_mc": 0.421035,
+   "busemann_progress_formula": 0.42123873898810693,
+   "busemann_progress_asymptotic": 0.4957999772386119,
+   "busemann_mean_mc": 0.06179485938978133,
+   "busemann_mean_formula": 0.06185960724032277,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.4210275,
+   "finiteD5_progress_formula": 0.42123143750976066,
+   "finiteD10_progress_mc": 0.421035,
+   "finiteD10_progress_formula": 0.4212387386566363,
+   "finiteD20_progress_mc": 0.421035,
+   "finiteD20_progress_formula": 0.42123873898810693
+  },
+  {
+   "r": 1,
+   "busemann_progress_mc": 0.3474325,
+   "busemann_progress_formula": 0.3470899533760961,
+   "busemann_progress_asymptotic": 0.38612941052021565,
+   "busemann_mean_mc": 0.2400989659239046,
+   "busemann_mean_formula": 0.2402290139165549,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.34741,
+   "finiteD5_progress_formula": 0.3470748915532078,
+   "finiteD10_progress_mc": 0.3474325,
+   "finiteD10_progress_formula": 0.34708995269232984,
+   "finiteD20_progress_mc": 0.3474325,
+   "finiteD20_progress_formula": 0.3470899533760961
+  },
+  {
+   "r": 2,
+   "busemann_progress_mc": 0.224735,
+   "busemann_progress_formula": 0.22441701432858502,
+   "busemann_progress_asymptotic": 0.23419932609727667,
+   "busemann_mean_mc": 0.8675516452818713,
+   "busemann_mean_formula": 0.8675616609660542,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.2247175,
+   "finiteD5_progress_formula": 0.22438304441196694,
+   "finiteD10_progress_mc": 0.224735,
+   "finiteD10_progress_formula": 0.22441701278651988,
+   "finiteD20_progress_mc": 0.224735,
+   "finiteD20_progress_formula": 0.22441701432858502
+  },
+  {
+   "r": 3,
+   "busemann_progress_mc": 0.1394725,
+   "busemann_progress_formula": 0.13975967923234073,
+   "busemann_progress_asymptotic": 0.14204907176203538,
+   "busemann_mean_mc": 1.711121795381521,
+   "busemann_mean_formula": 1.7108803420275933,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.139395,
+   "finiteD5_progress_formula": 0.13969812227961223,
+   "finiteD10_progress_mc": 0.1394725,
+   "finiteD10_progress_formula": 0.1397596764383616,
+   "finiteD20_progress_mc": 0.1394725,
+   "finiteD20_progress_formula": 0.13975967923234073
+  },
+  {
+   "r": 4,
+   "busemann_progress_mc": 0.085155,
+   "busemann_progress_formula": 0.08563681559461982,
+   "busemann_progress_asymptotic": 0.08615711720739454,
+   "busemann_mean_mc": 2.6501795889360427,
+   "busemann_mean_formula": 2.650005494715729,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.0850475,
+   "finiteD5_progress_formula": 0.08553192284424317,
+   "finiteD10_progress_mc": 0.085155,
+   "finiteD10_progress_formula": 0.08563681083555807,
+   "finiteD20_progress_mc": 0.085155,
+   "finiteD20_progress_formula": 0.08563681559461982
+  },
+  {
+   "r": 6,
+   "busemann_progress_mc": 0.03145,
+   "busemann_progress_formula": 0.03166928263726921,
+   "busemann_progress_asymptotic": 0.031695432131198756,
+   "busemann_mean_mc": 4.618331336805718,
+   "busemann_mean_formula": 4.61865700915557,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.031185,
+   "finiteD5_progress_formula": 0.031378396389521675,
+   "finiteD10_progress_mc": 0.03145,
+   "finiteD10_progress_formula": 0.031669269492099875,
+   "finiteD20_progress_mc": 0.03145,
+   "finiteD20_progress_formula": 0.03166928263726921
+  },
+  {
+   "r": 8,
+   "busemann_progress_mc": 0.011875,
+   "busemann_progress_formula": 0.011658794280127638,
+   "busemann_progress_asymptotic": 0.011660097860112774,
+   "busemann_mean_mc": 6.613784226421255,
+   "busemann_mean_formula": 6.614376451625901,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.01108,
+   "finiteD5_progress_formula": 0.010841367887743454,
+   "finiteD10_progress_mc": 0.011875,
+   "finiteD10_progress_formula": 0.011658758471030008,
+   "finiteD20_progress_mc": 0.011875,
+   "finiteD20_progress_formula": 0.011658794280127638
+  },
+  {
+   "r": 10,
+   "busemann_progress_mc": 0.00442,
+   "busemann_progress_formula": 0.0042894453720628235,
+   "busemann_progress_asymptotic": 0.004289510284782618,
+   "busemann_mean_mc": 8.613120373068522,
+   "busemann_mean_formula": 8.613796436678543,
+   "euclid_progress_mc": 0.5003475,
+   "finiteD5_progress_mc": 0.0,
+   "finiteD5_progress_formula": 0.0,
+   "finiteD10_progress_mc": 0.00442,
+   "finiteD10_progress_formula": 0.0042893480036442075,
+   "finiteD20_progress_mc": 0.00442,
+   "finiteD20_progress_formula": 0.0042894453720628235
+  }
+ ],
+ "ball": [
+  {
+   "R": 1,
+   "hyp_progress": 0.3956025,
+   "hyp_mean_change": 0.12433268671869444,
+   "euclid_progress": 0.50055
+  },
+  {
+   "R": 2,
+   "hyp_progress": 0.2950125,
+   "hyp_mean_change": 0.49771130576336,
+   "euclid_progress": 0.5000425
+  },
+  {
+   "R": 4,
+   "hyp_progress": 0.14117,
+   "hyp_mean_change": 1.8568078127768821,
+   "euclid_progress": 0.4981675
+  },
+  {
+   "R": 6,
+   "hyp_progress": 0.05835,
+   "hyp_mean_change": 3.6667859122085322,
+   "euclid_progress": 0.500425
+  },
+  {
+   "R": 8,
+   "hyp_progress": 0.02225,
+   "hyp_mean_change": 5.6282310084082,
+   "euclid_progress": 0.4990525
+  }
+ ],
+ "untruncated": [
+  {
+   "floor": "non_euclidean",
+   "R": 1,
+   "tiles_in_world": 16737,
+   "metric_progress": 0.330625,
+   "metric_progress_pred": 0.3384616762691634,
+   "graph_progress": 0.25875,
+   "graph_shortcut": 0.0
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 2,
+   "tiles_in_world": 16737,
+   "metric_progress": 0.27171875,
+   "metric_progress_pred": 0.27106004617899665,
+   "graph_progress": 0.1984375,
+   "graph_shortcut": 0.06875
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 3,
+   "tiles_in_world": 16737,
+   "metric_progress": 0.20704545454545453,
+   "metric_progress_pred": 0.2044374920808027,
+   "graph_progress": 0.15301136363636364,
+   "graph_shortcut": 0.07176136363636364
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 4,
+   "tiles_in_world": 16737,
+   "metric_progress": 0.15097222222222223,
+   "metric_progress_pred": 0.1492437770768505,
+   "graph_progress": 0.11657407407407408,
+   "graph_shortcut": 0.06381944444444444
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 5,
+   "tiles_in_world": 16737,
+   "metric_progress": 0.10739907587548637,
+   "metric_progress_pred": 0.10572517923238602,
+   "graph_progress": 0.08450875486381323,
+   "graph_shortcut": 0.05008207684824903
+  },
+  {
+   "floor": "euclidean",
+   "R": 1,
+   "tiles_in_world": 14641,
+   "metric_progress": 0.5,
+   "metric_progress_pred": 0.4981092330441992,
+   "graph_progress": 0.5,
+   "graph_shortcut": 0.0
+  },
+  {
+   "floor": "euclidean",
+   "R": 2,
+   "tiles_in_world": 14641,
+   "metric_progress": 0.49354166666666666,
+   "metric_progress_pred": 0.4972342854825872,
+   "graph_progress": 0.4166666666666667,
+   "graph_shortcut": 0.25
+  },
+  {
+   "floor": "euclidean",
+   "R": 3,
+   "tiles_in_world": 14641,
+   "metric_progress": 0.4973958333333333,
+   "metric_progress_pred": 0.49627147195748716,
+   "graph_progress": 0.4583333333333333,
+   "graph_shortcut": 0.2916666666666667
+  },
+  {
+   "floor": "euclidean",
+   "R": 4,
+   "tiles_in_world": 14641,
+   "metric_progress": 0.4958125,
+   "metric_progress_pred": 0.49531322967718955,
+   "graph_progress": 0.45,
+   "graph_shortcut": 0.35
+  },
+  {
+   "floor": "euclidean",
+   "R": 5,
+   "tiles_in_world": 14641,
+   "metric_progress": 0.4960833333333333,
+   "metric_progress_pred": 0.49429038929454827,
+   "graph_progress": 0.4666666666666667,
+   "graph_shortcut": 0.36666666666666664
+  }
+ ],
+ "direction_bias": [
+  {
+   "floor": "euclidean",
+   "R": 2,
+   "forward_share": 0.4996116203200249
+  },
+  {
+   "floor": "euclidean",
+   "R": 4,
+   "forward_share": 0.5067015868125097
+  },
+  {
+   "floor": "euclidean",
+   "R": 6,
+   "forward_share": 0.5131905648665426
+  },
+  {
+   "floor": "euclidean",
+   "R": null,
+   "forward_share": 0.6269397889509621
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 2,
+   "forward_share": 0.764535648513549
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 4,
+   "forward_share": 0.8908952187182095
+  },
+  {
+   "floor": "non_euclidean",
+   "R": 6,
+   "forward_share": 0.9454887218045113
+  },
+  {
+   "floor": "non_euclidean",
+   "R": null,
+   "forward_share": 0.9798692810457517
+  }
+ ]
+}

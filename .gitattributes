@@ -1,0 +1,6 @@
+# keep generated data byte-identical across platforms (some CSVs use CRLF)
+* text=auto
+*.csv -text
+*.jsonl -text
+*.png binary
+*.gif binary

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# external data and tools are cloned or built next to the project, not inside it
+esa/
+ext/
+*.zip
