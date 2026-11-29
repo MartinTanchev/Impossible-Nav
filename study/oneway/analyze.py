@@ -155,3 +155,42 @@ if dpath.exists():
     md.append("")
     (ROOT / "results_study" / "ONEWAY.md").write_text((ROOT / "results_study" / "ONEWAY.md").read_text() + "\n".join(md))
     print("\n".join(md))
+
+# ------------------------------------------------------------------ README figure
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+INK, INK2, GRID = "#191919", "#666666", "#e7e7e7"
+COLORS = {"grid37": "#257de0", "udg1369": "#f47230"}
+LABELS = {"grid37": "square grid", "udg1369": "unit-disk graph (formula applied unchanged)"}
+fig, ax = plt.subplots(figsize=(7.2, 4.4), dpi=150)
+fig.patch.set_facecolor("white")
+ax.set_facecolor("white")
+xs = np.linspace(0, 0.32, 100)
+ax.plot(xs, 1 / (1 - QP * D * xs), color=INK, lw=2, ls="--", zorder=1)
+ax.text(0.1, 1.62, f"formula, fitted on grids:\nsteps = d_F / (1 - {QP * D:.2f} p)", color=INK, fontsize=10)
+for k, f in enumerate(FLOORS):
+    med, lo, hi = [], [], []
+    for p in PS:
+        a = sorted(r["steps"] / r["phi0"] for r in rows if r["floor"] == f and r["p"] == p and clean(r))
+        med.append(st.median(a)); lo.append(a[len(a) // 4]); hi.append(a[3 * len(a) // 4])
+    x = np.array(PS) + (k - 0.5) * 0.006
+    ax.errorbar(x, med, yerr=[np.array(med) - lo, np.array(hi) - med], fmt="o", ms=8, color=COLORS[f],
+                ecolor=COLORS[f], elinewidth=2, capsize=0, mec="white", mew=2, zorder=3, label=LABELS[f])
+ax.set_xlabel("share of doors secretly rewired (p)", color=INK2)
+ax.set_ylabel("steps walked / floor-plan distance", color=INK2)
+ax.set_title("Online cost with a map wrong only at one-way doors\nmedian and interquartile range; 38-60 worlds per point (runs that never had to explore)",
+             color=INK, fontsize=11, loc="left")
+ax.set_xlim(0, 0.33); ax.set_ylim(0.95, 2.3)
+ax.grid(color=GRID, lw=0.8); ax.set_axisbelow(True)
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+for s in ("left", "bottom"):
+    ax.spines[s].set_color(GRID)
+ax.tick_params(colors=INK2)
+ax.legend(frameon=False, loc="upper left", labelcolor=INK)
+fig.tight_layout()
+fig.savefig(ROOT / "results_study" / "oneway_formula.png", facecolor="white")
+print("figure written")

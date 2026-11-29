@@ -4,6 +4,29 @@ Heuristic search and online navigation in **impossible spaces** (worlds with sec
 on Euclidean and non-Euclidean floors, with an application to space networking: a satellite contact
 plan is a map, and the contacts that really happen are the world.
 
+![Five agents crossing an impossible space on a hyperbolic floor](results/hyperbolic/example_world.png)
+
+*An impossible space on a non-Euclidean (hyperbolic {4,5}) floor: purple arrows are one-way doors that
+lead somewhere other than the neighbouring room. Five agents walk from the dot on the left to the star;
+the grey line is the true shortest route (14 steps). The A\* agents, which discover doors by walking
+through them, take 35-43 steps; the cautious breadcrumb agents take 116. Illustrative world, chosen
+where the classic agent does worst.*
+
+## Key results
+
+**1. A\* stays near-optimal as long as the heuristic's slack covers what the one-way doors shorten.**
+With reopening, A\* never costs more than the optimum plus the largest such shortfall (right panel:
+every run sits under the dashed bound). A looser heuristic is slower but harder to fool (left panel).
+
+![Slack trade-off and the Theorem 1 bound](results_part1/tradeoff.png)
+
+**2. Online cost has a closed form.** An agent that walks its believed shortest route and learns doors by
+using them needs about `d_F / (1 - 1.54 p)` steps, where `d_F` is the floor-plan distance and `p` the share
+of rewired doors. Fitted on grids, it carries over unchanged to unit-disk graphs. It covers runs where the
+map never disconnects (at p = 0.3, 27-37% of runs had to explore and fall outside it).
+
+![Closed-form online cost vs measured](results_study/oneway_formula.png)
+
 **Start here:** [`RESEARCH_SUMMARY.md`](RESEARCH_SUMMARY.md): every result, what was corrected, open
 questions, and the candidate paper. Prior work: [`NOVELTY.md`](NOVELTY.md).
 
