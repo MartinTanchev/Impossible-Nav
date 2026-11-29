@@ -1,5 +1,7 @@
 # impossible-nav
 
+[![tests](https://github.com/MartinTanchev/Impossible-Nav/actions/workflows/tests.yml/badge.svg)](https://github.com/MartinTanchev/Impossible-Nav/actions/workflows/tests.yml)
+
 Heuristic search and online navigation in **impossible spaces** (worlds with secretly one-way doors),
 on Euclidean and non-Euclidean floors, with an application to space networking: a satellite contact
 plan is a map, and the contacts that really happen are the world.

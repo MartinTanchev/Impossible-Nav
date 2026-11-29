@@ -1,0 +1,56 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    env:
+      CCSDS_DATA: ${{ github.workspace }}/../esa/ccsds-dtn-reference-scenarios
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch CCSDS reference scenarios (not shipped with the repo)
+        run: git clone --depth 1 https://github.com/esa/ccsds-dtn-reference-scenarios "$CCSDS_DATA"
+
+      - name: Byte-compile everything
+        run: python -m compileall -q impossible_nav part1 study tests run_demo.py analysis.py
+
+      - name: Run tests
+        run: python -m pytest -q tests
+
+  # Exact versions the published results were produced with
+  test-locked:
+    runs-on: ubuntu-latest
+    env:
+      CCSDS_DATA: ${{ github.workspace }}/../esa/ccsds-dtn-reference-scenarios
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-lock.txt
+      - run: git clone --depth 1 https://github.com/esa/ccsds-dtn-reference-scenarios "$CCSDS_DATA"
+      - run: python -m pytest -q tests
